@@ -2,76 +2,78 @@
 
 ##### Nouns
 
-| meaning                       | word    | special                    |
-| ----------------------------- | ------- | -------------------------- |
-| animal                        | mols    |                            |
-| apple                         | mechë   |                            |
-| basis, foundation             | mebël   |                            |
-| basket                        | faron   |                            |
-| bed                           | kun     |                            |
-| belly, abdomen                | sof     |                            |
-| blanket                       | karuta  |                            |
-| blood                         | lorsa   |                            |
-| bolete                        | lot     |                            |
-| bone                          | sik     |                            |
-| broadleaf forest              | dimël   |                            |
-| can, jug                      | fulse   |                            |
-| cheese                        | lutsën  |                            |
-| clearing                      | irche   |                            |
-| cloud                         | chitoya |                            |
-| conversation                  | la'ënsë | from *la'ën* "speak, talk" |
-| copper                        | sikë    |                            |
-| curve, bend                   | dak     |                            |
-| day                           | ngo     |                            |
-| dirt                          | hedë    |                            |
-| domesticated raptor           | kuna    |                            |
-| door                          | pokun   |                            |
-| eagle                         | sekara  |                            |
-| egg                           | metsë   |                            |
-| ember (of a fire)             | fis     |                            |
-| enemy                         | nabi    |                            |
-| evening                       | seshpë  |                            |
-| eye                           | hansa   | dual                       |
-| hare                          | paya    |                            |
-| hill                          | bon     |                            |
-| hollow                        | chales  |                            |
-| iron                          | los     |                            |
-| island                        | merchay |                            |
-| landscape, country            | blon    |                            |
-| marsh, wetland (no trees)     | koyo    |                            |
-| milk                          | lupsa   |                            |
-| morning                       | sarën   |                            |
-| mouth                         | polu    |                            |
-| narrow valley, canyon, ravine | shakchi |                            |
-| nation, tribe, community      | roskel  |                            |
-| night                         | tes     |                            |
-| noon, afternoon               | plen    |                            |
-| peak, top                     | brem    |                            |
-| pine forest                   | bere    |                            |
-| plate, dish                   | samasa  |                            |
-| pond, puddle (dirty)          | hanu    |                            |
-| raspberry                     | si'il   |                            |
-| salmon                        | krenël  |                            |
-| salt                          | krin    |                            |
-| sand                          | luf     |                            |
-| shelf mushroom                | lakën   |                            |
-| soup                          | saray   |                            |
-| steppe, plain, grassland      | wekshe  |                            |
-| stone pine                    | neltë   |                            |
-| stone, rock                   | tsoya   |                            |
-| string                        | newno   |                            |
-| summer                        | dont    |                            |
-| swamp, wetland (with trees)   | brali   |                            |
-| table                         | apsa    |                            |
-| terrace, stair step           | dunsël  |                            |
-| track (of an animal)          | lura    |                            |
-| tributary (river)             | tare    |                            |
-| vest, jacket, coat            | koyaul  |                            |
-| warbler (bird)                | morura  |                            |
-| winter                        | ginër   |                            |
-| woods, undergrowth            | mila    |                            |
-| wool                          | loshël  |                            |
-| yogurt                        | sonsël  |                            |
+| meaning                       | word     | special                    |
+| ----------------------------- | -------- | -------------------------- |
+| animal                        | mols     |                            |
+| apple                         | mechë    |                            |
+| basis, foundation             | mebël    |                            |
+| basket                        | faron    |                            |
+| bed                           | kun      |                            |
+| belly, abdomen                | sof      |                            |
+| blanket                       | karuta   |                            |
+| blood                         | lorsa    |                            |
+| bolete                        | lot      |                            |
+| bone                          | sik      |                            |
+| broadleaf forest              | dimël    |                            |
+| can, jug                      | fulse    |                            |
+| cheese                        | lutsën   |                            |
+| clearing                      | irche    |                            |
+| cloud                         | chitoya  |                            |
+| conversation                  | la'ënsë  | from *la'ën* "speak, talk" |
+| copper                        | sikë     |                            |
+| curve, bend                   | dak      |                            |
+| day                           | ngo      |                            |
+| dirt                          | hedë     |                            |
+| domesticated raptor           | kuna     |                            |
+| door                          | pokun    |                            |
+| eagle                         | sekara   |                            |
+| egg                           | metsë    |                            |
+| ember (of a fire)             | fis      |                            |
+| enemy                         | nabi     |                            |
+| evening                       | seshpë   |                            |
+| eye                           | hansa    | dual                       |
+| hare                          | paya     |                            |
+| hill                          | bon      |                            |
+| hollow                        | chales   |                            |
+| iron                          | los      |                            |
+| island                        | merchay  |                            |
+| landscape, country            | blon     |                            |
+| maggot                        | glusë    |                            |
+| marsh, wetland (no trees)     | koyo     |                            |
+| milk                          | lupsa    |                            |
+| morning                       | sarën    |                            |
+| mouth                         | polu     |                            |
+| narrow valley, canyon, ravine | shakchi  |                            |
+| nation, tribe, community      | roskel   |                            |
+| night                         | tes      |                            |
+| noon, afternoon               | plen     |                            |
+| peak, top                     | brem     |                            |
+| pine forest                   | bere     |                            |
+| plate, dish                   | samasa   |                            |
+| pond, puddle (dirty)          | hanu     |                            |
+| raspberry                     | si'il    |                            |
+| salmon                        | krenël   |                            |
+| salt                          | krin     |                            |
+| sand                          | luf      |                            |
+| shelf mushroom                | lakën    |                            |
+| soup                          | saray    |                            |
+| steppe, plain, grassland      | wekshe   |                            |
+| stone pine                    | neltë    | neltërë- in pl.            |
+| stone, rock                   | tsoya    |                            |
+| string                        | newno    |                            |
+| summer                        | dont     |                            |
+| swamp, wetland (with trees)   | brali    |                            |
+| table                         | apsa     |                            |
+| terrace, stair step           | dunsël   |                            |
+| track (of an animal)          | lura     |                            |
+| tributary (river)             | tare     |                            |
+| twig                          | kurëksha |                            |
+| vest, jacket, coat            | koyaul   |                            |
+| warbler (bird)                | morura   |                            |
+| winter                        | ginër    |                            |
+| woods, undergrowth            | mila     |                            |
+| wool                          | loshël   |                            |
+| yogurt                        | sonsël   |                            |
 
 ----
 ### Verbals
@@ -87,6 +89,7 @@
 | carry                         | ken     |         |                        |
 | clean up, wash                | dofi    |         |                        |
 | cook, boil                    | shira   | labile  |                        |
+| cook, make, prepare (food)    | donda   |         |                        |
 | cut out, excise               | sidë    |         |                        |
 | dance                         | lomën   |         |                        |
 | die                           | din     |         |                        |
@@ -116,9 +119,11 @@
 | quarrel, have an argument     | katël   |         |                        |
 | rain                          | hisa    |         |                        |
 | rattle                        | tures   | labile  | turedë- in cont./hab.  |
+| run (of a person or animal)   | ichë    |         |                        |
 | see                           | mekar   |         |                        |
 | separate (of fluid, ex. milk) | tifën   | labile  |                        |
 | shine (of the sun), glow      | shen    |         |                        |
+| sketch, draw                  | tawsi   |         |                        |
 | sleep                         | ban     |         |                        |
 | smell                         | udël    | labile  |                        |
 | snow                          | linël   |         |                        |
@@ -175,17 +180,19 @@
 ---
 ##### Adverbs
 
-| meaning     | word   |
-| ----------- | ------ |
-| just        | dain   |
-| now         | alsë   |
-| then, after | dachët |
-| very        | docho  |
+| meaning | word   |
+| ------- | ------ |
+| just    | dain   |
+| now     | alsë   |
+| still   | brehon |
+| very    | dayo   |
 
 ---
 ##### Conjunctions
-| meaning | word   |
-| ------- | ------ |
-| and     | in     |
-| because | tento  |
-| but     | mokshë |
+| meaning     | word   |
+| ----------- | ------ |
+| and         | hin    |
+| because     | tento  |
+| but         | mokshë |
+| if          | ren    |
+| then, after | dachët |
