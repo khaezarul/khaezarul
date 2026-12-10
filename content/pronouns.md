@@ -5,11 +5,11 @@
 | 2nd person singular         | ki      |
 | 3rd person singular         | dun     |
 | 3rd person singular obviate | taya    |
-| 1st person plural inclusive | mis     |
-| 1st person plural exclusive | karë    |
-| 2nd person plural           | olt     |
+| 1st person plural inclusive | meli    |
+| 1st person plural exclusive | kara    |
+| 2nd person plural           | hori    |
 | 3rd person plural           | rin     |
-| 3rd person plural obviate   | saksha  |
+| 3rd person plural obviate   | sako    |
 
 ---
 

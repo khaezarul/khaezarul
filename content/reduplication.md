@@ -1,15 +1,30 @@
-##### Reduplication of the last syllable
+There are two types of reduplication: strong and weak.
 
-- {i, u, e, o} all become {ë} in the new syllable
-- {s} becomes {r} between vowels
-- most of the time, when a word ends in {ën, ël, ër}, it is the *next-to-last* syllable that is duplicated instead (mebël => mebël*më* rather than mebël*bë*)
-- when a disallowed cluster would be created, the last consonant wins out and the previous one is deleted; however if the deleted one is voiceless (=> {p, t, k, f, s, sh}) the remaining consonant will be made voiceless ({b, d, g} => {p, t, k})
+If the word is strong, the vowel of the duplicate syllable stays the same as that of the original one.
 
-Examples:
-- nabi => nabibë
-- brem => brembë
-- lupsa => lupsara
-- chales => chalelë
-- lakën => lakënla
-- paya => payaya
-- dont => dontë
+If the word is weak, this new vowel changes in different ways depending on how the word is structured. Here are the classes of weak words:
+
+##### Class 1 (usually mono- or disyllabic)
+
+{a, e, i, o, u, ë} => {a, i, i, o, o, ë}
+
+##### Class 2DI
+
+The syllable is duplicated in the same way as *Class 1*, but if the word ends in *o*, that ending vowel becomes *u*. Like so: mido => midodu.
+
+##### Class 2TRI
+This works similarly to *Class 2DI*, but here the word already ends with *u*, which becomes *o* when the duplicated syllable is added. Like so: taboku => tabokoku.
+
+##### Class 3
+
+This happens when the word ends in a consonant or V{y, u} diphthong. Instead of reduplication, the vowel *ë* is added after the stem. Like so: tofau => tofawë, haron => haronë.
+
+##### Class 4
+
+Here, a vowel is added between the next-to-last consonant and {r, l, m, n, ǹ, y, w}. For {r, l, m, n, ǹ}, this is *ë*, for {y, w} it is *a*. Like so: manyë => man*a*yë, sablo => sab*ë*lu, sohni => soh*ë*ni.
+
+This class can combine with others.
+
+##### Class 5
+
+This class is specifically for the irregular behavior of words ending in {p, t, k, b, d, g} {i, u}. The second {p, t, k, b, d, g} becomes ', and the vowel lowers to {e, o}. Like so: piki => piki'e.

@@ -1,146 +1,142 @@
 ### To be
 
-| 1sg         | imperfective | perfective | continuous | habitual   |
-| ----------- | ------------ | ---------- | ---------- | ---------- |
-| past        | sakëkon      | geshalan   | lenlëkon   | lenlëlan   |
-| present     | sakën        | geshadan   | lenlën     | lenlëdan   |
-| future      | sakëmin      | geshaton   | lenlëmin   | lenlëton   |
-| subjunctive | sakëmikon    | geshatokon | lenlëmikon | lenlëtokon |
-
-| 2/3sg       | imperfective | perfective | continuous | habitual  |
-| ----------- | ------------ | ---------- | ---------- | --------- |
-| past        | sakëko       | geshala    | lenlëko    | lenlëla   |
-| present     | sakë         | geshada    | lenlë      | lenlëda   |
-| future      | sakëmi       | geshato    | lenlëmi    | lenlëto   |
-| subjunctive | sakëmiko     | geshatoko  | lenlëmiko  | lenlëtoko |
-
-| pl          | imperfective | perfective  | continuous  | habitual    |
-| ----------- | ------------ | ----------- | ----------- | ----------- |
-| past        | sakëkora     | geshalara   | lenlëkora   | lenlëlara   |
-| present     | sakëra       | geshadara   | lenlëra     | lenlëdara   |
-| future      | sakëmira     | geshatora   | lenlëmira   | lenlëtora   |
-| subjunctive | sakëmikora   | geshatokora | lenlëmikora | lenlëtokora |
-
-----
-
-### To go
-
-| 1sg         | imperfective | perfective | continuous | habitual  |
-| ----------- | ------------ | ---------- | ---------- | --------- |
-| past        | salkon       | salan      | nenëkon    | nenëlan   |
-| present     | salën        | saldan     | nenën      | nenëdan   |
-| future      | salmin       | salton     | nenëmin    | nenëton   |
-| subjunctive | salmikon     | saltokon   | nenëmikon  | nenëtokon |
-
-| 2/3sg       | imperfective | perfective | continuous | habitual |
-| ----------- | ------------ | ---------- | ---------- | -------- |
-| past        | salko        | sala       | nenëko     | nenëla   |
-| present     | sal          | salda      | nenë       | nenëda   |
-| future      | salmi        | salto      | nenëmi     | nenëto   |
-| subjunctive | salmiko      | saltoko    | nenëmiko   | nenëtoko |
-
-| pl          | imperfective | perfective | continuous | habitual   |
-| ----------- | ------------ | ---------- | ---------- | ---------- |
-| past        | salkora      | salara     | nenëkora   | nenëlara   |
-| present     | salra        | saldara    | nenëra     | nenëdara   |
-| future      | salmira      | saltora    | nenëmira   | nenëtora   |
-| subjunctive | salmikora    | saltokora  | nenëmikora | nenëtokora |
-
----
-
-### To come
-
-| 1sg         | imperfective | perfective | continuous  | habitual    |
-| ----------- | ------------ | ---------- | ----------- | ----------- |
-| past        | todrakon     | todralan   | kupsërkon   | kupsërlan   |
-| present     | todran       | todradan   | kupsërn     | kupsërdan   |
-| future      | todramin     | todraton   | kupsërmin   | kupsërton   |
-| subjunctive | todramikon   | todratokon | kupsërmikon | kupsërtokon |
-
-| 2/3sg       | imperfective | perfective | continuous | habitual   |
-| ----------- | ------------ | ---------- | ---------- | ---------- |
-| past        | todrako      | todrala    | kupsërko   | kupsërla   |
-| present     | todra        | todrada    | kupsër     | kupsërda   |
-| future      | todrami      | todrato    | kupsërmi   | kupsërto   |
-| subjunctive | todramiko    | todratoko  | kupsërmiko | kupsërtoko |
-
-| pl          | imperfective | perfective  | continuous   | habitual     |
-| ----------- | ------------ | ----------- | ------------ | ------------ |
-| past        | todrakora    | todralara   | kupsërkora   | kupsërlara   |
-| present     | todrara      | todradara   | kupsëra      | kupsërdara   |
-| future      | todramira    | todratora   | kupsërmira   | kupsërtora   |
-| subjunctive | todramikora  | todratokora | kupsërmikora | kupsërtokora |
-
----
-
-### To say
-
-| 1sg         | imperfective | perfective | continuous     | habitual       |
-| ----------- | ------------ | ---------- | -------------- | -------------- |
-| past        | finkëkon     | finkëlan   | renshashakon   | renshashalan   |
-| present     | finkën       | finkëdan   | renshashan     | renshashadan   |
-| future      | finkëmin     | finkëton   | renshashamin   | renshashaton   |
-| subjunctive | finkëmikon   | finkëtokon | renshashamikon | renshashatokon |
-
-| 2/3sg       | imperfective | perfective | continuous    | habitual      |
+| 1sg         | imperfective | perfective | continuous    | habitual      |
 | ----------- | ------------ | ---------- | ------------- | ------------- |
-| past        | finkëko      | finkëla    | renshashako   | renshashala   |
-| present     | finkë        | finkëda    | renshasha     | renshashada   |
-| future      | finkëmi      | finkëto    | renshashami   | renshashato   |
-| subjunctive | finkëmiko    | finkëtoko  | renshashamiko | renshashatoko |
+| past        | latkona      | orënlana   | pelserenkona  | pelserenlana  |
+| present     | ladna        | ornëdana   | pelserena     | pelserendana  |
+| future      | ladmina      | ornëtona   | pelserelmina  | pelserentona  |
+| subjunctive | ladmayna     | ornëtohna  | pelserelmayna | pelserentohna |
 
-| pl          | imperfective | perfective  | continuous      | habitual        |
-| ----------- | ------------ | ----------- | --------------- | --------------- |
-| past        | finkëkora    | finkëlara   | renshashakora   | renshashalara   |
-| present     | finkëra      | finkëdara   | renshashara     | renshashadara   |
-| future      | finkëmira    | finkëtora   | renshashamira   | renshashatora   |
-| subjunctive | finkëmikora  | finkëtokora | renshashamikora | renshashatokora |
-
----
-
-### To be able to, can
-
-| 1sg         | imperfective | perfective | continuous   | habitual     |
+| 2/3sg       | imperfective | perfective | continuous   | habitual     |
 | ----------- | ------------ | ---------- | ------------ | ------------ |
-| past        | rikon        | rilan      | teltatakon   | teltatalan   |
-| present     | rirën        | ridan      | teltatan     | teltatadan   |
-| future      | rimin        | riton      | teltatamin   | teltataton   |
-| subjunctive | rimikon      | ritokon    | teltatamikon | teltatatokon |
-
-| 2/3sg       | imperfective | perfective | continuous  | habitual    |
-| ----------- | ------------ | ---------- | ----------- | ----------- |
-| past        | riko         | rila       | teltatako   | teltatala   |
-| present     | ris          | rida       | teltata     | teltatada   |
-| future      | rimi         | rito       | teltatami   | teltatato   |
-| subjunctive | rimiko       | ritoko     | teltatamiko | teltatatoko |
+| past        | latko        | orënla     | pelserenko   | pelserenla   |
+| present     | lad          | ornëda     | pelseren     | pelserenda   |
+| future      | ladmi        | ornëto     | pelserelmi   | pelserento   |
+| subjunctive | ladmiyu      | ornëtohu   | pelserelmiyu | pelserentohu |
 
 | pl          | imperfective | perfective | continuous    | habitual      |
 | ----------- | ------------ | ---------- | ------------- | ------------- |
-| past        | rikora       | ritara     | teltatakora   | teltatalara   |
-| present     | ritra        | ridara     | teltatara     | teltatadara   |
-| future      | rimira       | ritora     | teltatamira   | teltatatora   |
-| subjunctive | rimikora     | ritokora   | teltatamikora | teltatatokora |
+| past        | latkori      | orënlari   | pelserenkori  | pelserenlari  |
+| present     | ladri        | ornëdari   | pelserenri    | pelserendari  |
+| future      | ladmiri      | ornëtori   | pelserelmiri  | pelserentori  |
+| subjunctive | ladmayri     | ornëtohri  | pelserelmayri | pelserentohri |
+
+---
+### To have
+
+| 1sg         | imperfective | perfective | continuous | habitual   |
+| ----------- | ------------ | ---------- | ---------- | ---------- |
+| past        | branaykona   | huslana    | tokënkona  | tokënlana  |
+| present     | branayna     | hurdana    | tokëna     | tokëndana  |
+| future      | branaymina   | hurtona    | tokëlmina  | tokëntona  |
+| subjunctive | branaymayna  | hurtohna   | tokëlmayna | tokëntohna |
+
+| 2/3sg       | imperfective | perfective | continuous | habitual  |
+| ----------- | ------------ | ---------- | ---------- | --------- |
+| past        | branayko     | husla      | tokënko    | tokënla   |
+| present     | branyë       | hurda      | tokën      | tokënda   |
+| future      | branaymi     | hurto      | tokëlmi    | tokënto   |
+| subjunctive | branaymiyu   | hurtohu    | tokëlmiyu  | tokëntohu |
+
+| pl          | imperfective | perfective | continuous | habitual   |
+| ----------- | ------------ | ---------- | ---------- | ---------- |
+| past        | branaykori   | huslari    | tokënkori  | tokënlari  |
+| present     | branayri     | hurdari    | tokënri    | tokëndari  |
+| future      | branaymiri   | hurtori    | tokëlmiri  | tokëntori  |
+| subjunctive | branaymayri  | hurtohri   | tokëlmayri | tokëntohri |
+
+---
+### To go
+
+| 1sg         | imperfective | perfective | continuous    | habitual      |
+| ----------- | ------------ | ---------- | ------------- | ------------- |
+| past        | derdekona    | derdelana  | kaynononkona  | kaynononlana  |
+| present     | derdena      | derdedana  | kaynonona     | kaynonondana  |
+| future      | derdemina    | derdetona  | kaynonolmina  | kaynonontona  |
+| subjunctive | derdemayna   | derdetohna | kaynonolmayna | kaynonontohna |
+
+| 2/3sg       | imperfective | perfective | continuous   | habitual     |
+| ----------- | ------------ | ---------- | ------------ | ------------ |
+| past        | derdeko      | derdela    | kaynononko   | kaynononla   |
+| present     | derde        | derdeda    | kaynonon     | kaynononda   |
+| future      | derdemi      | derdeto    | kaynonolmi   | kaynononto   |
+| subjunctive | derdemiyu    | derdetohu  | kaynonolmiyu | kaynonontohu |
+
+| pl          | imperfective | perfective | continuous    | habitual      |
+| ----------- | ------------ | ---------- | ------------- | ------------- |
+| past        | derdekori    | derdelari  | kaynononkori  | kaynononlari  |
+| present     | derderi      | derdedari  | kaynononri    | kaynonondari  |
+| future      | derdemiri    | derdetori  | kaynonolmiri  | kaynonontori  |
+| subjunctive | derdemayri   | derdetohri | kaynonolmayri | kaynonontohri |
+
+---
+### To come
+
+| 1sg         | imperfective | perfective | continuous   | habitual     |
+| ----------- | ------------ | ---------- | ------------ | ------------ |
+| past        | lekakona     | leklana    | esririnkona  | esririnlana  |
+| present     | lekna        | lekadana   | esririna     | esririndana  |
+| future      | lekmina      | lekatona   | esririlmina  | esririntona  |
+| subjunctive | lekmayna     | lekatohna  | esririlmayna | esririntohna |
+
+| 2/3sg       | imperfective | perfective | continuous  | habitual    |
+| ----------- | ------------ | ---------- | ----------- | ----------- |
+| past        | lekako       | lekla      | esririnko   | esririnla   |
+| present     | leka         | lekada     | esririnë    | esririnda   |
+| future      | lekmi        | lekato     | esririlmi   | esririnto   |
+| subjunctive | lekmiyu      | lekatohu   | esririlmiyu | esririntohu |
+
+| pl          | imperfective | perfective | continuous   | habitual     |
+| ----------- | ------------ | ---------- | ------------ | ------------ |
+| past        | lekakori     | leklari    | esririnkori  | esririnlari  |
+| present     | lekri        | lekadari   | esririnri    | esririndari  |
+| future      | lekmiri      | lekatori   | esririlmiri  | esririntori  |
+| subjunctive | lekmayri     | lekatohri  | esririlmayri | esririntohri |
+
+---
+### To be able to, can
+
+| 1sg         | imperfective | perfective | continuous     | habitual       |
+| ----------- | ------------ | ---------- | -------------- | -------------- |
+| past        | nepekona     | nepelana   | shinsësnëkona  | shinsësënlana  |
+| present     | nepena       | nepedana   | shinsësëna     | shinsësnëdana  |
+| future      | nepemina     | nepetona   | shinsësëlmina  | shinsësnëtona  |
+| subjunctive | nepemayna    | nepetohna  | shinsësëlmayna | shinsësnëtohna |
+
+| 2/3sg       | imperfective | perfective | continuous    | habitual      |
+| ----------- | ------------ | ---------- | ------------- | ------------- |
+| past        | nepeko       | nepela     | shinsësnëko   | shinsësënla   |
+| present     | nepe         | nepeda     | shinsësnë     | shinsësnëda   |
+| future      | nepemi       | nepeto     | shinsësëlmi   | shinsësnëto   |
+| subjunctive | nepemiyu     | nepetohu   | shinsësëlmiyu | shinsësnëtohu |
+
+| pl          | imperfective | perfective | continuous     | habitual       |
+| ----------- | ------------ | ---------- | -------------- | -------------- |
+| past        | nepekori     | nepelari   | shinsësnëkori  | shinsësënlari  |
+| present     | neperi       | nepedari   | shinsësënri    | shinsësnëdari  |
+| future      | nepemiri     | nepetori   | shinsësëlmiri  | shinsësnëtori  |
+| subjunctive | nepemayri    | nepetohri  | shinsësëlmayri | shinsësnëtohri |
 
 ---
 ### To have to, must
 
-| 1sg         | imperfective | perfective | continuous  | habitual    |
+| 1sg         | imperfective | perfective | continuous   | habitual     |
+| ----------- | ------------ | ---------- | ------------ | ------------ |
+| past        | shiwakona    | shiwalana  | kalalankona  | kalalanlana  |
+| present     | shiwana      | shiwadana  | kalalana     | kalalandana  |
+| future      | shiwamina    | shiwatona  | kalalalmina  | kalalantona  |
+| subjunctive | shiwamayna   | shiwatohna | kalalalmayna | kalalantohna |
+
+| 2/3sg       | imperfective | perfective | continuous  | habitual    |
 | ----------- | ------------ | ---------- | ----------- | ----------- |
-| past        | kulyakon     | kulyalan   | satërëkon   | satërëlan   |
-| present     | kulyan       | kulyadan   | satërën     | satërëdan   |
-| future      | kulyamin     | kulyaton   | satërëmin   | satërëton   |
-| subjunctive | kulyamikon   | kulyatokon | satërëmikon | satërëtokon |
+| past        | shiwako      | shiwala    | kalalanko   | kalalanla   |
+| present     | shiwa        | shiwada    | kalalanë    | kalalanda   |
+| future      | shiwami      | shiwato    | kalalalmi   | kalalanto   |
+| subjunctive | shiwamiyu    | shiwatohu  | kalalalmiyu | kalalantohu |
 
-| 2/3sg       | imperfective | perfective | continuous | habitual   |
-| ----------- | ------------ | ---------- | ---------- | ---------- |
-| past        | kulyako      | kulyala    | satërëko   | satërëla   |
-| present     | kulya        | kulyada    | satërë     | satërëda   |
-| future      | kulyami      | kulyato    | satërëmi   | satërëto   |
-| subjunctive | kulyamiko    | kulyatoko  | satërëmiko | satërëtoko |
-
-| pl          | imperfective | perfective  | continuous   | habitual     |
-| ----------- | ------------ | ----------- | ------------ | ------------ |
-| past        | kulyakora    | kulyalara   | satërëkora   | satërëlara   |
-| present     | kulyara      | kulyadara   | satërëra     | satërëdara   |
-| future      | kulyamira    | kulyatora   | satërëmira   | satërëtora   |
-| subjunctive | kulyamikora  | kulyatokora | satërëmikora | satërëtokora |
+| pl          | imperfective | perfective | continuous   | habitual     |
+| ----------- | ------------ | ---------- | ------------ | ------------ |
+| past        | shiwakori    | shiwalari  | kalalankori  | kalalanlari  |
+| present     | shiwari      | shiwadari  | kalalanri    | kalalandari  |
+| future      | shiwamiri    | shiwatori  | kalalalmiri  | kalalantori  |
+| subjunctive | shiwamayri   | shiwatohri | kalalalmayri | kalalantohri |

@@ -1,1 +1,0 @@
-Enjoy the server language! Documentation is in progress <3
