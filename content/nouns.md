@@ -2,8 +2,6 @@
 
 There is a plural form, that is generally made by duplicating the last consonant and vowel of the noun. However, there are some significant rules and irregularities here, for which I will direct you to the page [[reduplication]].
 
-Some nouns have an irregular suffix *-rok*. These nouns are virtually all paired body parts or clothing items. These are marked as "dual" in [[words]].
-
 ---
 ### Possession
 
