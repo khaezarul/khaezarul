@@ -21,6 +21,7 @@ There is also the "suffixal form", which happens when the word is followed by a 
 | afternoon        | sangën   |            |                                                                  | 3       |
 | battle           | praynu   | prayën-    |                                                                  | 4, 2TRI |
 | belly            | taba     |            |                                                                  | strong  |
+| blanket          | lap      |            |                                                                  | 3       |
 | body             | mungga   |            |                                                                  | strong  |
 | brick, flagstone | parna    |            |                                                                  | strong  |
 | cave             | marbu    | marab-     |                                                                  | 4, 2TRI |
@@ -34,13 +35,19 @@ There is also the "suffixal form", which happens when the word is followed by a 
 | ear              | sa'on    |            |                                                                  | 3       |
 | earth            | manyë    | manay-     | manayay- in plural                                               | 4       |
 | evening          | mehori   | mehos-     | mehorishi- in plural                                             | 1       |
+| extended family  | tila     |            |                                                                  | strong  |
 | eye              | kitsu    | kits-      |                                                                  | 2TRI    |
 | father           | pasmë    | pasëm      |                                                                  | 4       |
+| fire             | el       |            |                                                                  | 3       |
 | food             | mednu    | medën-     |                                                                  | 4       |
 | frog             | herin    |            |                                                                  | 3       |
 | goat             | pa'aku   | pa'ak-     |                                                                  | 2TRI    |
 | head             | pau      |            | pawën- in definite singular                                      | 3       |
+| heart            | dahru    |            |                                                                  | strong  |
+| honey            | winë     |            |                                                                  | strong  |
 | house            | kango    | kang-      |                                                                  | 2DI     |
+| incest           | tilarësa | tilarës-   | tilarësara- in plural                                            | 1       |
+| inside           | runama   |            |                                                                  | strong  |
 | iron             | enta     | enit-      |                                                                  | 1       |
 | juice            | shidra   | shidër-    | shidërën- in definite singular                                   | 1       |
 | man              | temer    |            |                                                                  | 3       |
@@ -50,8 +57,10 @@ There is also the "suffixal form", which happens when the word is followed by a 
 | mountain         | dis      |            |                                                                  | 3       |
 | night            | sohni    | sohën-     |                                                                  | 4       |
 | noon, midday     | tomori   | tomos-     | tomorishi- in plural                                             | 1       |
+| outside          | yama     |            |                                                                  | strong  |
 | path, trail      | saha     | sah-       |                                                                  | 1       |
 | person, human    | sado     | sad-       |                                                                  | 2DI     |
+| pine tree        | tsega    |            |                                                                  | strong  |
 | quicksand        | samru    | samis-     | samrosu in plural // samroso- in suffixed plural                 | 2TRI    |
 | roof             | lepë     |            |                                                                  | strong  |
 | salamander       | kapa     | kap-       |                                                                  | 1       |
@@ -92,6 +101,7 @@ There is also the "suffixal form", which happens when the word is followed by a 
 | get                                | kanë    |            |                                                                              | strong    |
 | give birth to, birth               | hiko    |            |                                                                              | strong    |
 | grab                               | felki   | felak-     |                                                                              | 5         |
+| grill, roast                       | sabaki  | sabak-     |                                                                              | 5         |
 | hate, dislike                      | gehin   |            |                                                                              | 3         |
 | hear                               | wan     |            |                                                                              | 3         |
 | help                               | aris    |            |                                                                              | 3         |
@@ -117,6 +127,7 @@ There is also the "suffixal form", which happens when the word is followed by a 
 | shine, glow                        | shika   | shik-      |                                                                              | 1         |
 | sing                               | aldo    |            |                                                                              | strong    |
 | sit                                | asa     |            | asara- in cont./hab.                                                         | 1         |
+| sleep                              | lon     |            |                                                                              | 3         |
 | smell                              | ugyu    |            |                                                                              | strong    |
 | sneak, slink                       | fuhi    | fuh-       | fuh- in any suffixed form including -ko                                      | 1         |
 | stand                              | heto    | het-       |                                                                              | 1         |
@@ -124,44 +135,47 @@ There is also the "suffixal form", which happens when the word is followed by a 
 | take                               | udra    |            |                                                                              | strong    |
 | talk                               | tele    |            |                                                                              | strong    |
 | taste                              | mi'o    | mi-        |                                                                              | 1         |
+| think                              | matse   |            |                                                                              | strong    |
 | touch, feel                        | senki   |            |                                                                              | strong, 5 |
+| visit                              | rusle   |            |                                                                              | strong    |
 | wait                               | hoshi   |            |                                                                              | strong    |
 | walk                               | tanabi  | tanab-     | tanab- in any suffixed form including -ko                                    | 5         |
 | want, desire                       | sarna   |            | sarnanga- in cont./hab.                                                      | 3         |
 | worry                              | sobi    | sob-       |                                                                              | 5         |
 
-
-
 ---
 ##### Adjectives
 
-| meaning    | word   | suff. form | irregularities                            | class  |
-| ---------- | ------ | ---------- | ----------------------------------------- | ------ |
-| bad        | mafa   | maf-       |                                           | 1      |
-| big        | gango  |            |                                           | strong |
-| boring     | rahshi | rahas-     | rahshiri- in plural                       | 1      |
-| cold       | hedra  | hedër-     | hedër- in any suffixed form including -ko | 4      |
-| dry        | depli  | depël-     |                                           | 1      |
-| fine, okay | fali   |            |                                           | strong |
-| fun        | tome   |            |                                           | strong |
-| good       | sori   | sor-       | sor- in any suffixed form including -ko   | 1      |
-| happy      | ima    |            |                                           | strong |
-| hard       | na'obu | na'ob-     |                                           | 2TRI   |
-| small      | selta  | selat-     |                                           | 1      |
-| soft       | arde   |            |                                           | strong |
-| tired      | nihe   |            |                                           | strong |
-| warm       | mido   | mid-       |                                           | 1      |
-| wet        | nautë  | nawat-     |                                           | 1      |
-| whole      | satla  | satël-     | satël- in any suffixed form including -ko | 1      |
+| meaning        | word   | suff. form | irregularities                            | class  |
+| -------------- | ------ | ---------- | ----------------------------------------- | ------ |
+| bad            | mafa   | maf-       |                                           | 1      |
+| big            | gango  |            |                                           | strong |
+| boring         | rahshi | rahas-     | rahshiri- in plural                       | 1      |
+| cold           | hedra  | hedër-     | hedër- in any suffixed form including -ko | 4      |
+| dry            | depli  | depël-     |                                           | 1      |
+| evil           | ternu  | terën-     |                                           | 2TRI   |
+| fine, okay     | fali   |            |                                           | strong |
+| fun            | tome   |            |                                           | strong |
+| funny          | enar   |            |                                           | 3      |
+| good           | sori   | sor-       | sor- in any suffixed form including -ko   | 1      |
+| good (of food) | kalo   |            |                                           | strong |
+| happy          | ima    |            |                                           | strong |
+| hard           | na'obu | na'ob-     |                                           | 2TRI   |
+| small          | selta  | selat-     |                                           | 1      |
+| soft           | arde   |            |                                           | strong |
+| tired          | nihe   |            |                                           | strong |
+| warm           | mido   | mid-       |                                           | 1      |
+| wet            | nautë  | nawat-     |                                           | 1      |
+| whole          | satla  | satël-     | satël- in any suffixed form including -ko | 1      |
 
 ---
 ### Adverbials
 ##### Adverbs
 
-| meaning | word  |
-| ------- | ----- |
-| just    | din   |
-| very    | perga |
+| meaning | word |
+| ------- | ---- |
+| just    | din  |
+| very    | ya   |
 
 ---
 ##### Postpositions
@@ -175,6 +189,7 @@ There is also the "suffixal form", which happens when the word is followed by a 
 | over                              | eba  |
 | under                             | alo  |
 | with (comitative, *with* friends) | kas  |
+| out                               | hi   |
 
 ---
 ##### Conjunctions

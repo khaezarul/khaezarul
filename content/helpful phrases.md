@@ -24,13 +24,13 @@ No mafna.
 
 I'm very bad.
 
-No mafna perga.
+No mafna ya.
 
 ---
 
 I'm very tired.
 
-No nihena perga.
+No nihena ya.
 
 ---
 
