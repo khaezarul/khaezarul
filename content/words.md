@@ -196,10 +196,10 @@ There is also the "suffixal form", which happens when the word is followed by a 
 | like                              | sa   |
 | next to, to the side of           | selë |
 | on                                | ban  |
+| out                               | hi   |
 | over                              | eba  |
 | under                             | alo  |
 | with (comitative, *with* friends) | kas  |
-| out                               | hi   |
 
 ---
 ##### Conjunctions
