@@ -27,7 +27,7 @@ There is also the "suffixal form", which happens when the word is followed by a 
 | breast (woman)            | uptu     |            |                                                                  | strong  |
 | brick, flagstone          | parna    |            |                                                                  | strong  |
 | cave                      | marbu    | marab-     |                                                                  | 4, 2TRI |
-| cheese                    | makli    | makël-     | makëlën- in definite singular                                    | 1       |
+| cheese                    | makli    | makël-     | makëlën- in definite singular // makël- in any suffixed form     | 1       |
 | conversation              | teleroki | telerok-   | from *tele* "talk"                                               | 1       |
 | copper                    | nayno    |            |                                                                  | strong  |
 | day                       | rane     |            |                                                                  | strong  |
@@ -110,6 +110,7 @@ There is also the "suffixal form", which happens when the word is followed by a 
 | get                                | kanë    |            |                                                                              | strong    |
 | give birth to, birth               | hiko    |            |                                                                              | strong    |
 | grab                               | felki   | felak-     |                                                                              | 5         |
+| graze                              | meshi   |            | meshiri- in cont./hab.                                                       | 1         |
 | grill, roast                       | sabaki  | sabak-     |                                                                              | 5         |
 | hate, dislike                      | gehin   |            |                                                                              | 3         |
 | hear                               | wan     |            |                                                                              | 3         |
@@ -182,10 +183,12 @@ There is also the "suffixal form", which happens when the word is followed by a 
 ### Adverbials
 ##### Adverbs
 
-| meaning | word |
-| ------- | ---- |
-| just    | din  |
-| very    | ya   |
+| meaning | word     |
+| ------- | -------- |
+| just    | din      |
+| very    | ya       |
+| today   | ranelin  |
+| tonight | sohënlin |
 
 ---
 ##### Postpositions
