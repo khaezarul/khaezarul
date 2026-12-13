@@ -16,65 +16,72 @@ There is also the "suffixal form", which happens when the word is followed by a 
 ### Nominals
 ##### Nouns
 
-| meaning          | word     | suff. form | irregularities                                                   | class   |
-| ---------------- | -------- | ---------- | ---------------------------------------------------------------- | ------- |
-| afternoon        | sangën   |            |                                                                  | 3       |
-| battle           | praynu   | prayën-    |                                                                  | 4, 2TRI |
-| belly            | taba     |            |                                                                  | strong  |
-| blanket          | lap      |            |                                                                  | 3       |
-| body             | mungga   |            |                                                                  | strong  |
-| brick, flagstone | parna    |            |                                                                  | strong  |
-| cave             | marbu    | marab-     |                                                                  | 4, 2TRI |
-| cheese           | makli    | makël-     | makëlën- in definite singular                                    | 1       |
-| conversation     | teleroki | telerok-   | from *tele* "talk"                                               | 1       |
-| copper           | nayno    |            |                                                                  | strong  |
-| day              | rane     |            |                                                                  | strong  |
-| door             | kohi     | koh-       |                                                                  | 1       |
-| drink            | senu     | seno-      |                                                                  | 2DI     |
-| duck             | lacha    |            |                                                                  | strong  |
-| ear              | sa'on    |            |                                                                  | 3       |
-| earth            | manyë    | manay-     | manayay- in plural                                               | 4       |
-| evening          | mehori   | mehos-     | mehorishi- in plural                                             | 1       |
-| extended family  | tila     |            |                                                                  | strong  |
-| eye              | kitsu    | kits-      |                                                                  | 2TRI    |
-| father           | pasmë    | pasëm      |                                                                  | 4       |
-| fire             | el       |            |                                                                  | 3       |
-| food             | mednu    | medën-     |                                                                  | 4       |
-| frog             | herin    |            |                                                                  | 3       |
-| goat             | pa'aku   | pa'ak-     |                                                                  | 2TRI    |
-| head             | pau      |            | pawën- in definite singular                                      | 3       |
-| heart            | dahru    |            |                                                                  | strong  |
-| honey            | winë     |            |                                                                  | strong  |
-| house            | kango    | kang-      |                                                                  | 2DI     |
-| incest           | tilarësa | tilarës-   | tilarësara- in plural                                            | 1       |
-| inside           | runama   |            |                                                                  | strong  |
-| iron             | enta     | enit-      |                                                                  | 1       |
-| juice            | shidra   | shidër-    | shidërën- in definite singular                                   | 1       |
-| man              | temer    |            |                                                                  | 3       |
-| moon             | shiri    | shis-      | shirishi- in plural                                              | 1       |
-| morning          | na'ni    | na'ën      |                                                                  | 1       |
-| mother           | masmë    | masëm      |                                                                  | 4       |
-| mountain         | dis      |            |                                                                  | 3       |
-| night            | sohni    | sohën-     |                                                                  | 4       |
-| noon, midday     | tomori   | tomos-     | tomorishi- in plural                                             | 1       |
-| outside          | yama     |            |                                                                  | strong  |
-| path, trail      | saha     | sah-       |                                                                  | 1       |
-| person, human    | sado     | sad-       |                                                                  | 2DI     |
-| pine tree        | tsega    |            |                                                                  | strong  |
-| quicksand        | samru    | samis-     | samrosu in plural // samroso- in suffixed plural                 | 2TRI    |
-| roof             | lepë     |            |                                                                  | strong  |
-| salamander       | kapa     | kap-       |                                                                  | 1       |
-| sausage          | toraulu  | torawël-   | torawëlën- in definite singular // toraulolo- in suffixed plural | 4, 2TRI |
-| sheep            | safla    | safël-     |                                                                  | 1       |
-| sky              | fayda    | fayad-     |                                                                  | 1       |
-| star             | ila      | il-        | ilën- in definite singular                                       | 1       |
-| stone            | deko     |            |                                                                  | strong  |
-| sun              | gon      |            |                                                                  | 3       |
-| village, town    | deya     | day-       | dayën- in definite singular                                      | 1       |
-| water            | nis      |            |                                                                  | 3       |
-| woman            | kilshe   |            |                                                                  | strong  |
-| wood             | itna     | itën-      |                                                                  | 1       |
-| world            | hida     |            |                                                                  | strong  |
+| meaning                   | word     | suff. form | irregularities                                                   | class   |
+| ------------------------- | -------- | ---------- | ---------------------------------------------------------------- | ------- |
+| afternoon                 | sangën   |            |                                                                  | 3       |
+| battle                    | praynu   | prayën-    |                                                                  | 4, 2TRI |
+| belly                     | taba     |            |                                                                  | strong  |
+| blanket                   | lap      |            |                                                                  | 3       |
+| body                      | mungga   |            |                                                                  | strong  |
+| bone                      | teno     |            |                                                                  | strong  |
+| breast (woman)            | uptu     |            |                                                                  | strong  |
+| brick, flagstone          | parna    |            |                                                                  | strong  |
+| cave                      | marbu    | marab-     |                                                                  | 4, 2TRI |
+| cheese                    | makli    | makël-     | makëlën- in definite singular                                    | 1       |
+| conversation              | teleroki | telerok-   | from *tele* "talk"                                               | 1       |
+| copper                    | nayno    |            |                                                                  | strong  |
+| day                       | rane     |            |                                                                  | strong  |
+| door                      | kohi     | koh-       |                                                                  | 1       |
+| drink                     | senu     | seno-      |                                                                  | 2DI     |
+| duck                      | lacha    |            |                                                                  | strong  |
+| ear                       | sa'on    |            |                                                                  | 3       |
+| earth                     | manyë    | manay-     | manayay- in plural                                               | 4       |
+| evening                   | mehori   | mehos-     | mehorishi- in plural                                             | 1       |
+| extended family           | tila     |            |                                                                  | strong  |
+| eye                       | kitsu    | kits-      |                                                                  | 2TRI    |
+| father                    | pasmë    | pasëm      |                                                                  | 4       |
+| fire                      | el       |            |                                                                  | 3       |
+| food                      | mednu    | medën-     |                                                                  | 4       |
+| friend                    | fechë    | feday-     | fedayë- in plural // feday- in any suffixed form                 |         |
+| frog                      | herin    |            |                                                                  | 3       |
+| goat                      | pa'aku   | pa'ak-     |                                                                  | 2TRI    |
+| goose                     | ye'u     |            |                                                                  | strong  |
+| head                      | pau      |            | pawën- in definite singular                                      | 3       |
+| heart                     | dahru    |            |                                                                  | strong  |
+| honey                     | winë     |            |                                                                  | strong  |
+| house                     | kango    | kang-      |                                                                  | 2DI     |
+| incest                    | tilarësa | tilarës-   | tilarësara- in plural                                            | 1       |
+| inside                    | runama   |            |                                                                  | strong  |
+| iron                      | enta     | enit-      |                                                                  | 1       |
+| juice                     | shidra   | shidër-    | shidërën- in definite singular                                   | 1       |
+| man                       | temer    |            |                                                                  | 3       |
+| marsh, wetland (no trees) | salo     | sal-       | salën- in definite singular                                      | 1       |
+| moon                      | shiri    | shis-      | shirishi- in plural                                              | 1       |
+| morning                   | na'ni    | na'ën-     |                                                                  | 1       |
+| mother                    | masmë    | masëm-     |                                                                  | 4       |
+| mountain                  | dis      |            |                                                                  | 3       |
+| night                     | sohni    | sohën-     |                                                                  | 4       |
+| noon, midday              | tomori   | tomos-     | tomorishi- in plural                                             | 1       |
+| outside                   | yama     |            |                                                                  | strong  |
+| path, trail               | saha     | sah-       |                                                                  | 1       |
+| person, human             | sado     | sad-       |                                                                  | 2DI     |
+| pine tree                 | tsega    |            |                                                                  | strong  |
+| quicksand                 | samru    | samis-     | samrosu in plural // samroso- in suffixed plural                 | 2TRI    |
+| rabbit                    | telta    | telat-     |                                                                  | 1       |
+| roof                      | lepë     |            |                                                                  | strong  |
+| salamander, newt          | kapa     | kap-       |                                                                  | 1       |
+| sausage                   | toraulu  | torawël-   | torawëlën- in definite singular // toraulolo- in suffixed plural | 4, 2TRI |
+| sheep                     | safla    | safël-     |                                                                  | 1       |
+| sky                       | fayda    | fayad-     |                                                                  | 1       |
+| star                      | ila      | il-        | ilën- in definite singular                                       | 1       |
+| stone                     | deko     |            |                                                                  | strong  |
+| string (instrument)       | tinta    |            |                                                                  | strong  |
+| sun                       | gon      |            |                                                                  | 3       |
+| village, town             | deya     | day-       | dayën- in definite singular                                      | 1       |
+| water                     | nis      |            |                                                                  | 3       |
+| woman                     | kilshe   |            |                                                                  | strong  |
+| wood                      | itna     | itën-      |                                                                  | 1       |
+| world                     | hida     |            |                                                                  | strong  |
 
 ----
 ### Verbals
@@ -95,8 +102,10 @@ There is also the "suffixal form", which happens when the word is followed by a 
 | eat                                | medo    | med-       |                                                                              | 1         |
 | feel (emotion, pain, etc.)         | shimode |            |                                                                              | strong    |
 | fight (physical)                   | te'a    | te'-       |                                                                              | 1         |
+| fight (verbal)                     | boknë   | bokën-     |                                                                              | 4         |
 | find                               | sarene  |            |                                                                              | strong    |
 | follow                             | nanoha  | nanoh-     |                                                                              | 1         |
+| forget                             | wunë    |            |                                                                              | strong    |
 | fry (with oil, as opposed to bake) | chimë   |            |                                                                              | strong    |
 | get                                | kanë    |            |                                                                              | strong    |
 | give birth to, birth               | hiko    |            |                                                                              | strong    |
@@ -109,6 +118,7 @@ There is also the "suffixal form", which happens when the word is followed by a 
 | join                               | roso    |            |                                                                              | strong    |
 | kill                               | kuren   |            |                                                                              | 3         |
 | know                               | dalti   | dalat-     |                                                                              | 5         |
+| learn, study                       | tanya   |            |                                                                              | strong    |
 | lie down                           | wago    |            |                                                                              | strong    |
 | listen                             | kiyo    |            |                                                                              | strong    |
 | live                               | bon     |            |                                                                              | 3         |
