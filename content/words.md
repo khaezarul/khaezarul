@@ -19,6 +19,8 @@ There is also the "suffixal form", which happens when the word is followed by a 
 | meaning                   | word     | suff. form | irregularities                                                   | class   |
 | ------------------------- | -------- | ---------- | ---------------------------------------------------------------- | ------- |
 | afternoon                 | sangën   |            |                                                                  | 3       |
+| ant                       | tosni    | tosën-     |                                                                  | 4       |
+| arm                       | sata     |            |                                                                  | strong  |
 | battle                    | praynu   | prayën-    |                                                                  | 4, 2TRI |
 | belly                     | taba     |            |                                                                  | strong  |
 | blanket                   | lap      |            |                                                                  | 3       |
@@ -42,26 +44,34 @@ There is also the "suffixal form", which happens when the word is followed by a 
 | father                    | pasmë    | pasëm      |                                                                  | 4       |
 | fire                      | el       |            |                                                                  | 3       |
 | food                      | mednu    | medën-     |                                                                  | 4       |
+| foot                      | kuta     | kut-       |                                                                  | 1       |
 | friend                    | fechë    | feday-     | fedayë- in plural // feday- in any suffixed form                 |         |
 | frog                      | herin    |            |                                                                  | 3       |
 | goat                      | pa'aku   | pa'ak-     |                                                                  | 2TRI    |
 | goose                     | ye'u     |            |                                                                  | strong  |
-| head                      | pau      |            | pawën- in definite singular                                      | 3       |
+| grass                     | san      |            |                                                                  | 3       |
+| hand                      | soka     |            |                                                                  | strong  |
+| head                      | pau      |            | pawën- in definite singular // pau- in possessive                | 3       |
 | heart                     | dahru    |            |                                                                  | strong  |
+| homestead, hut            | tohre    |            |                                                                  | strong  |
 | honey                     | winë     |            |                                                                  | strong  |
 | house                     | kango    | kang-      |                                                                  | 2DI     |
 | incest                    | tilarësa | tilarës-   | tilarësara- in plural                                            | 1       |
 | inside                    | runama   |            |                                                                  | strong  |
 | iron                      | enta     | enit-      |                                                                  | 1       |
-| juice                     | shidra   | shidër-    | shidërën- in definite singular                                   | 1       |
+| juice                     | shidra   | shidër-    | shidërën- in definite singular // shidër- in possessive          | 1       |
+| leg                       | pashka   |            |                                                                  | strong  |
+| lip                       | banu     |            |                                                                  | strong  |
 | man                       | temer    |            |                                                                  | 3       |
-| marsh, wetland (no trees) | salo     | sal-       | salën- in definite singular                                      | 1       |
+| marsh, wetland (no trees) | salo     | sal-       | salën- in definite singular // sal- in possessive                | 1       |
 | moon                      | shiri    | shis-      | shirishi- in plural                                              | 1       |
 | morning                   | na'ni    | na'ën-     |                                                                  | 1       |
 | mother                    | masmë    | masëm-     |                                                                  | 4       |
 | mountain                  | dis      |            |                                                                  | 3       |
+| mouth                     | me'i     | me'-       | me'- in possessive                                               | 1       |
 | night                     | sohni    | sohën-     |                                                                  | 4       |
 | noon, midday              | tomori   | tomos-     | tomorishi- in plural                                             | 1       |
+| nose                      | nawe     |            |                                                                  | strong  |
 | outside                   | yama     |            |                                                                  | strong  |
 | path, trail               | saha     | sah-       |                                                                  | 1       |
 | person, human             | sado     | sad-       |                                                                  | 2DI     |
@@ -70,14 +80,15 @@ There is also the "suffixal form", which happens when the word is followed by a 
 | rabbit                    | telta    | telat-     |                                                                  | 1       |
 | roof                      | lepë     |            |                                                                  | strong  |
 | salamander, newt          | kapa     | kap-       |                                                                  | 1       |
+| salt                      | roko     |            |                                                                  | strong  |
 | sausage                   | toraulu  | torawël-   | torawëlën- in definite singular // toraulolo- in suffixed plural | 4, 2TRI |
 | sheep                     | safla    | safël-     |                                                                  | 1       |
 | sky                       | fayda    | fayad-     |                                                                  | 1       |
-| star                      | ila      | il-        | ilën- in definite singular                                       | 1       |
+| star                      | ila      | il-        | ilën- in definite singular // il- in possessive                  | 1       |
 | stone                     | deko     |            |                                                                  | strong  |
 | string (instrument)       | tinta    |            |                                                                  | strong  |
 | sun                       | gon      |            |                                                                  | 3       |
-| village, town             | deya     | day-       | dayën- in definite singular                                      | 1       |
+| village, town             | deya     | day-       | dayën- in definite singular // day- in possessive                | 1       |
 | water                     | nis      |            |                                                                  | 3       |
 | woman                     | kilshe   |            |                                                                  | strong  |
 | wood                      | itna     | itën-      |                                                                  | 1       |
@@ -95,6 +106,7 @@ There is also the "suffixal form", which happens when the word is followed by a 
 | breathe                            | hosnë   | hosën-     |                                                                              | 4         |
 | build                              | nabaku  | nabak-     |                                                                              | 2TRI      |
 | burn                               | arsa    |            |                                                                              | strong    |
+| cut                                | oro'i   | oro'-      | oro'- in any suffixed form including -ko                                     | 1         |
 | die                                | kaha    | kah-       |                                                                              | 1         |
 | dig                                | piki    | pik-       |                                                                              | 5         |
 | do                                 | magyu   |            |                                                                              | strong    |
@@ -150,6 +162,7 @@ There is also the "suffixal form", which happens when the word is followed by a 
 | touch, feel                        | senki   |            |                                                                              | strong, 5 |
 | visit                              | rusle   |            |                                                                              | strong    |
 | wait                               | hoshi   |            |                                                                              | strong    |
+| wake up                            | kamri   |            |                                                                              | strong    |
 | walk                               | tanabi  | tanab-     | tanab- in any suffixed form including -ko                                    | 5         |
 | want, desire                       | sarna   |            | sarnanga- in cont./hab.                                                      | 3         |
 | worry                              | sobi    | sob-       |                                                                              | 5         |
@@ -172,6 +185,10 @@ There is also the "suffixal form", which happens when the word is followed by a 
 | good (of food) | kalo   |            |                                           | strong |
 | happy          | ima    |            |                                           | strong |
 | hard           | na'obu | na'ob-     |                                           | 2TRI   |
+| long           | nili   |            |                                           | strong |
+| poor           | parkë  |            |                                           | strong |
+| rich           | gose   |            |                                           | strong |
+| short          | yega   | yeg-       |                                           | 1      |
 | small          | selta  | selat-     |                                           | 1      |
 | soft           | arde   |            |                                           | strong |
 | tired          | nihe   |            |                                           | strong |
@@ -183,12 +200,13 @@ There is also the "suffixal form", which happens when the word is followed by a 
 ### Adverbials
 ##### Adverbs
 
-| meaning | word     |
-| ------- | -------- |
-| just    | din      |
-| very    | ya       |
-| today   | ranelin  |
-| tonight | sohënlin |
+| meaning                        | word     |
+| ------------------------------ | -------- |
+| just (he *just* didn't know)   | din      |
+| just, now (I *just* came back) | ma       |
+| today                          | ranelin  |
+| tonight                        | sohënlin |
+| very                           | ya       |
 
 ---
 ##### Postpositions

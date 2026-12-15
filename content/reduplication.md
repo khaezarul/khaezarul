@@ -1,3 +1,9 @@
+If the consonant of the original syllable is {ch, sh}, the one in the duplicate syllable becomes *y*. Like so: lacha => lachaya.
+
+If the consonant of the original syllable is *ts*, the one in the duplicate syllable becomes *r*. Like so: matsa => matsara.
+
+----
+
 There are two types of reduplication: strong and weak.
 
 If the word is strong, the vowel of the duplicate syllable stays the same as that of the original one.
@@ -14,6 +20,7 @@ The syllable is duplicated in the same way as *Class 1*, but if the word ends in
 
 ##### Class 2TRI
 This works similarly to *Class 2DI*, but here the word already ends with *u*, which becomes *o* when the duplicated syllable is added. Like so: taboku => tabokoku.
+This also holds with non-reduplication suffixes. Like so taboku-hën => tabokohën.
 
 ##### Class 3
 
