@@ -31,6 +31,7 @@ There is also the "suffixal form", which happens when the word is followed by a 
 | brick, flagstone          | parna    |            |                                                                  | strong  |
 | cave                      | marbu    | marab-     |                                                                  | 4, 2TRI |
 | cheese                    | makli    | makël-     | makëlën- in definite singular // makël- in any suffixed form     | 1       |
+| cloud                     | demi     | dem-       | dem- in any suffixed form                                        | 1       |
 | conversation              | teleroki | telerok-   | from *tele* "talk"                                               | 1       |
 | copper                    | nayno    |            |                                                                  | strong  |
 | day                       | rane     |            |                                                                  | strong  |
@@ -45,6 +46,7 @@ There is also the "suffixal form", which happens when the word is followed by a 
 | father                    | pasmë    | pasëm      |                                                                  | 4       |
 | fire                      | el       |            |                                                                  | 3       |
 | fish                      | hiro     | hir-       | hirën- in definite singular // hir- in any suffixed form         | 2DI     |
+| fog, mist                 | fine     |            |                                                                  | strong  |
 | food                      | mednu    | medën-     |                                                                  | 4       |
 | foot                      | kuta     | kut-       |                                                                  | 1       |
 | friend                    | fechë    | feday-     | fedayë- in plural // feday- in any suffixed form                 |         |
@@ -96,6 +98,7 @@ There is also the "suffixal form", which happens when the word is followed by a 
 | sun                       | gon      |            |                                                                  | 3       |
 | village, town             | deya     | day-       | dayën- in definite singular // day- in possessive                | 1       |
 | water                     | nis      |            |                                                                  | 3       |
+| wind                      | esle     |            |                                                                  | strong  |
 | woman                     | kilshe   |            |                                                                  | strong  |
 | wood                      | itna     | itën-      |                                                                  | 1       |
 | world                     | hida     |            |                                                                  | strong  |
@@ -104,107 +107,121 @@ There is also the "suffixal form", which happens when the word is followed by a 
 ### Verbals
 ##### Verbs
 
-| meaning                            | word    | suff. form | irregularities                                                               | class     |
-| ---------------------------------- | ------- | ---------- | ---------------------------------------------------------------------------- | --------- |
-| ask                                | tebna   | tebën-     |                                                                              | 1         |
-| boil                               | piri    | pis-       | pirishi- in cont./hab. // pir- in suffixed forms outside of {m, n, ng, r, l} | 1         |
-| break                              | karsu   | karis-     | karsoro- in cont./hab.                                                       | 2TRI      |
-| breathe                            | hosnë   | hosën-     |                                                                              | 4         |
-| build                              | nabaku  | nabak-     |                                                                              | 2TRI      |
-| burn                               | arsa    |            |                                                                              | strong    |
-| cut                                | oro'i   | oro'-      | oro'- in any suffixed form including -ko                                     | 1         |
-| die                                | kaha    | kah-       |                                                                              | 1         |
-| dig                                | piki    | pik-       |                                                                              | 5         |
-| do                                 | magyu   |            |                                                                              | strong    |
-| drink                              | sen     |            |                                                                              | 3         |
-| eat                                | medo    | med-       |                                                                              | 1         |
-| feel (emotion, pain, etc.)         | shimode |            |                                                                              | strong    |
-| fight (physical)                   | te'a    | te'-       |                                                                              | 1         |
-| fight (verbal)                     | boknë   | bokën-     |                                                                              | 4         |
-| find                               | sarene  |            |                                                                              | strong    |
-| follow                             | nanoha  | nanoh-     |                                                                              | 1         |
-| forget                             | wunë    |            |                                                                              | strong    |
-| fry (with oil, as opposed to bake) | chimë   |            |                                                                              | strong    |
-| get                                | kanë    |            |                                                                              | strong    |
-| give birth to, birth               | hiko    |            |                                                                              | strong    |
-| grab                               | felki   | felak-     |                                                                              | 5         |
-| graze                              | meshi   |            | meshiri- in cont./hab.                                                       | 1         |
-| grill, roast                       | sabaki  | sabak-     |                                                                              | 5         |
-| hate, dislike                      | gehin   |            |                                                                              | 3         |
-| hear                               | wan     |            |                                                                              | 3         |
-| help                               | aris    |            |                                                                              | 3         |
-| hurt, be hurt                      | shanka  |            |                                                                              | strong    |
-| join                               | roso    |            |                                                                              | strong    |
-| jump, leap                         | kilti   |            |                                                                              | strong    |
-| kill                               | kuren   |            |                                                                              | 3         |
-| know                               | dalti   | dalat-     |                                                                              | 5         |
-| learn, study                       | tanya   |            |                                                                              | strong    |
-| lie down                           | wago    |            |                                                                              | strong    |
-| listen                             | kiyo    |            |                                                                              | strong    |
-| live                               | bon     |            |                                                                              | 3         |
-| look                               | nefra   | nefër-     | nefër- in any suffixed form including -ko                                    | 4         |
-| lose (a game or battle)            | nete    |            |                                                                              | strong    |
-| lose (stuff)                       | sap     |            |                                                                              | 3         |
-| love, like                         | namine  |            |                                                                              | strong    |
-| make                               | songgu  | songg-     |                                                                              | 2TRI      |
-| need                               | ekra    | ekër-      |                                                                              | 4         |
-| play                               | halwë   | halau-     | halwau- in cont./hab. // halwawë- in cont./hab. {m, n, ng, r, l}suffix       | 1         |
-| put                                | kekna   | kekën-     |                                                                              | 1         |
-| rain                               | migla   | migël-     | migël- in any suffixed form including -ko                                    | 1         |
-| run, run away                      | rendu   | rend-/ren- |                                                                              | 2TRI      |
-| save up, stock up on               | imba    |            |                                                                              | strong    |
-| see                                | tir     |            |                                                                              | 3         |
-| shine, glow                        | shika   | shik-      |                                                                              | 1         |
-| sing                               | aldo    |            |                                                                              | strong    |
-| sit                                | asa     |            | asara- in cont./hab.                                                         | 1         |
-| sleep                              | lon     |            |                                                                              | 3         |
-| smell                              | ugyu    |            |                                                                              | strong    |
-| sneak, slink                       | fuhi    | fuh-       | fuh- in any suffixed form including -ko                                      | 1         |
-| stand                              | heto    | het-       |                                                                              | 1         |
-| stir                               | hi'da   | hi'ad-     |                                                                              | 1         |
-| survive                            | chale   |            |                                                                              | strong    |
-| take                               | udra    |            |                                                                              | strong    |
-| talk                               | tele    |            |                                                                              | strong    |
-| taste                              | mi'o    | mi-        |                                                                              | 1         |
-| think                              | matse   |            |                                                                              | strong    |
-| touch, feel                        | senki   |            |                                                                              | strong, 5 |
-| visit                              | rusle   |            |                                                                              | strong    |
-| wait                               | hoshi   |            |                                                                              | strong    |
-| wake up                            | kamri   |            |                                                                              | strong    |
-| walk                               | tanabi  | tanab-     | tanab- in any suffixed form including -ko                                    | 5         |
-| want, desire                       | sarna   |            | sarnanga- in cont./hab.                                                      | 3         |
-| worry                              | sobi    | sob-       |                                                                              | 5         |
+| meaning                                  | word    | suff. form | irregularities                                                               | class     |
+| ---------------------------------------- | ------- | ---------- | ---------------------------------------------------------------------------- | --------- |
+| ask                                      | tebna   | tebën-     |                                                                              | 1         |
+| blow (wind)                              | sefna   | sefën-     |                                                                              | 1         |
+| boil                                     | piri    | pis-       | pirishi- in cont./hab. // pir- in suffixed forms outside of {m, n, ng, r, l} | 1         |
+| break                                    | karsu   | karis-     | karsoro- in cont./hab.                                                       | 2TRI      |
+| breathe                                  | hosnë   | hosën-     |                                                                              | 4         |
+| build                                    | nabaku  | nabak-     |                                                                              | 2TRI      |
+| burn                                     | arsa    |            |                                                                              | strong    |
+| cut                                      | oro'i   | oro'-      | oro'- in any suffixed form including -ko                                     | 1         |
+| die                                      | kaha    | kah-       |                                                                              | 1         |
+| dig                                      | piki    | pik-       |                                                                              | 5         |
+| do                                       | magyu   |            |                                                                              | strong    |
+| drink                                    | sen     |            |                                                                              | 3         |
+| eat                                      | medo    | med-       |                                                                              | 1         |
+| feel (emotion, pain, etc.)               | shimode |            |                                                                              | strong    |
+| fight (physical)                         | te'a    | te'-       |                                                                              | 1         |
+| fight (verbal)                           | boknë   | bokën-     |                                                                              | 4         |
+| find                                     | sarene  |            |                                                                              | strong    |
+| follow                                   | nanoha  | nanoh-     |                                                                              | 1         |
+| forget                                   | wunë    |            |                                                                              | strong    |
+| fry (with oil, as opposed to bake/roast) | chimë   |            |                                                                              | strong    |
+| get                                      | kanë    |            |                                                                              | strong    |
+| give birth to, birth                     | hiko    |            |                                                                              | strong    |
+| grab                                     | felki   | felak-     |                                                                              | 5         |
+| graze                                    | meshi   |            | meshiri- in cont./hab.                                                       | 1         |
+| grill, roast                             | sabaki  | sabak-     |                                                                              | 5         |
+| hate, dislike                            | gehin   |            |                                                                              | 3         |
+| hear                                     | wan     |            |                                                                              | 3         |
+| help                                     | aris    |            |                                                                              | 3         |
+| hurt, be hurt                            | shanka  |            |                                                                              | strong    |
+| join                                     | roso    |            |                                                                              | strong    |
+| jump, leap                               | kilti   |            |                                                                              | strong    |
+| kill                                     | kuren   |            |                                                                              | 3         |
+| know                                     | dalti   | dalat-     |                                                                              | 5         |
+| learn, study                             | tanya   |            |                                                                              | strong    |
+| lie down                                 | wago    |            |                                                                              | strong    |
+| listen                                   | kiyo    |            |                                                                              | strong    |
+| live                                     | bon     |            |                                                                              | 3         |
+| look                                     | nefra   | nefër-     | nefër- in any suffixed form including -ko                                    | 4         |
+| lose (a game or battle)                  | nete    |            |                                                                              | strong    |
+| lose (stuff)                             | sap     |            |                                                                              | 3         |
+| love, like                               | namine  |            |                                                                              | strong    |
+| make                                     | songgu  | songg-     |                                                                              | 2TRI      |
+| need                                     | ekra    | ekër-      |                                                                              | 4         |
+| play                                     | halwë   | halau-     | halwau- in cont./hab. // halwawë- in cont./hab. {m, n, ng, r, l}suffix       | 1         |
+| put                                      | kekna   | kekën-     |                                                                              | 1         |
+| rain                                     | migla   | migël-     | migël- in any suffixed form including -ko                                    | 1         |
+| run, run away                            | rendu   | rend-/ren- |                                                                              | 2TRI      |
+| save up, stock up on                     | imba    |            |                                                                              | strong    |
+| see                                      | tir     |            |                                                                              | 3         |
+| shine, glow                              | shika   | shik-      |                                                                              | 1         |
+| sing                                     | aldo    |            |                                                                              | strong    |
+| sit                                      | asa     |            | asara- in cont./hab.                                                         | 1         |
+| sleep                                    | lon     |            |                                                                              | 3         |
+| smell                                    | ugyu    |            |                                                                              | strong    |
+| sneak, slink                             | fuhi    | fuh-       | fuh- in any suffixed form including -ko                                      | 1         |
+| snow                                     | kile    |            |                                                                              | strong    |
+| stand                                    | heto    | het-       |                                                                              | 1         |
+| stir                                     | hi'da   | hi'ad-     |                                                                              | 1         |
+| storm, be stormy                         | ulfa    |            |                                                                              | strong    |
+| survive                                  | chale   |            |                                                                              | strong    |
+| take                                     | udra    |            |                                                                              | strong    |
+| talk                                     | tele    |            |                                                                              | strong    |
+| taste                                    | mi'o    | mi-        |                                                                              | 1         |
+| think                                    | matse   |            |                                                                              | strong    |
+| touch, feel                              | senki   |            |                                                                              | strong, 5 |
+| visit                                    | rusle   |            |                                                                              | strong    |
+| wait                                     | hoshi   |            |                                                                              | strong    |
+| wake up                                  | kamri   |            |                                                                              | strong    |
+| walk                                     | tanabi  | tanab-     | tanab- in any suffixed form including -ko                                    | 5         |
+| want, desire                             | sarna   |            | sarnanga- in cont./hab.                                                      | 3         |
+| worry                                    | sobi    | sob-       |                                                                              | 5         |
+
 
 ---
 ##### Adjectives
 
-| meaning        | word   | suff. form | irregularities                            | class  |
-| -------------- | ------ | ---------- | ----------------------------------------- | ------ |
-| bad            | mafa   | maf-       |                                           | 1      |
-| big            | gango  |            |                                           | strong |
-| boring         | rahshi | rahas-     | rahshiri- in plural                       | 1      |
-| cold           | hedra  | hedër-     | hedër- in any suffixed form including -ko | 4      |
-| dry            | depli  | depël-     |                                           | 1      |
-| even, smooth   | helo   |            |                                           | strong |
-| evil           | ternu  | terën-     |                                           | 2TRI   |
-| fine, okay     | fali   |            |                                           | strong |
-| fun            | tome   |            |                                           | strong |
-| funny          | enar   |            |                                           | 3      |
-| good           | sori   | sor-       | sor- in any suffixed form including -ko   | 1      |
-| good (of food) | kalo   |            |                                           | strong |
-| happy          | ima    |            |                                           | strong |
-| hard           | na'obu | na'ob-     |                                           | 2TRI   |
-| long           | nili   |            |                                           | strong |
-| poor           | parkë  |            |                                           | strong |
-| rich           | gose   |            |                                           | strong |
-| rough          | ferosa | feros-     | ferosara- in plural                       | 1      |
-| short          | yega   | yeg-       |                                           | 1      |
-| small          | selta  | selat-     |                                           | 1      |
-| soft           | arde   |            |                                           | strong |
-| tired          | nihe   |            |                                           | strong |
-| warm           | mido   | mid-       |                                           | 1      |
-| wet            | nautë  | nawat-     |                                           | 1      |
-| whole          | satla  | satël-     | satël- in any suffixed form including -ko | 1      |
+
+| meaning        | word   | suff. form | irregularities                                                  | class  |
+| -------------- | ------ | ---------- | --------------------------------------------------------------- | ------ |
+| bad            | mafa   | maf-       |                                                                 | 1      |
+| big            | gango  |            |                                                                 | strong |
+| bored          | rahshi | rahas-     | rahshiri- in plural                                             | 1      |
+| boring, dull   | sem    |            |                                                                 | 3      |
+| cold           | hedra  | hedër-     | hedër- in any suffixed form including -ko                       | 4      |
+| dry            | depli  | depël-     |                                                                 | 1      |
+| dull           | pomi   | pom-       | pom- in any suffixed form including -ko                         | 1      |
+| even, smooth   | helo   |            |                                                                 | strong |
+| evil           | ternu  | terën-     |                                                                 | 2TRI   |
+| fast           | kanata | kanat-     |                                                                 | 1      |
+| fine, okay     | fali   |            |                                                                 | strong |
+| fun            | tome   |            |                                                                 | strong |
+| funny          | enar   |            |                                                                 | 3      |
+| good           | sori   | sor-       | sor- in any suffixed form including -ko                         | 1      |
+| good (of food) | kalo   |            |                                                                 | strong |
+| happy          | ima    |            |                                                                 | strong |
+| hard           | na'obu | na'ob-     |                                                                 | 2TRI   |
+| healthy        | fiski  | fisk-      |                                                                 | 5      |
+| long           | nili   |            |                                                                 | strong |
+| poor           | parkë  |            |                                                                 | strong |
+| rich           | gose   |            |                                                                 | strong |
+| rough          | ferosa | feros-     | ferosara- in plural                                             | 1      |
+| sharp          | ireshi | ires-      | ires- in any suffixed form including -ko // ireshiri- in plural | 1      |
+| short          | yega   | yeg-       |                                                                 | 1      |
+| sick           | echë   |            |                                                                 | strong |
+| small          | selta  | selat-     |                                                                 | 1      |
+| soft           | arde   |            |                                                                 | strong |
+| stiff          | kata   | kat-       |                                                                 | 1      |
+| tall, long     | mintu  | minat-     |                                                                 | 2TRI   |
+| tired          | nihe   |            |                                                                 | strong |
+| warm           | mido   | mid-       |                                                                 | 1      |
+| wet            | nautë  | nawat-     |                                                                 | 1      |
+| whole          | satla  | satël-     | satël- in any suffixed form including -ko                       | 1      |
+
 
 ---
 ### Adverbials

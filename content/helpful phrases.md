@@ -48,13 +48,13 @@ No sorna, tan nihena.
 
 I'm bored.
 
-No rahshi kanëna.
+No rahshi.
 
 ---
 
-I'm having fun.
+It is fun.
 
-No tome kanëna.
+Dun tome.
 
 ---
 
@@ -79,6 +79,12 @@ Ki saki magyuyun?
 What are you (plural) doing?
 
 Hori saki magyuyunri?
+
+---
+
+Show me! / Show it to me!
+
+Dun no tir magyu!
 
 ---
 
