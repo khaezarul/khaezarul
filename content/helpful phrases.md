@@ -34,7 +34,7 @@ No nihena ya.
 
 ---
 
-I'm good just feeling tired.
+I'm good, just feeling tired.
 
 No sorna, nihena din.
 
@@ -48,7 +48,7 @@ No sorna, tan nihena.
 
 I'm bored.
 
-No rahshi.
+No rahshina.
 
 ---
 
@@ -85,6 +85,12 @@ Hori saki magyuyunri?
 Show me! / Show it to me!
 
 Dun no tir magyu!
+
+---
+
+Show!
+
+Tir magyu!
 
 ---
 
