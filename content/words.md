@@ -98,6 +98,7 @@ There is also the "suffixal form", which happens when the word is followed by a 
 | sun                       | gon      |            |                                                                  | 3       |
 | village, town             | deya     | day-       | dayën- in definite singular // day- in possessive                | 1       |
 | water                     | nis      |            |                                                                  | 3       |
+| wheat                     | do'a     | do'-       |                                                                  | 1       |
 | wind                      | esle     |            |                                                                  | strong  |
 | woman                     | kilshe   |            |                                                                  | strong  |
 | wood                      | itna     | itën-      |                                                                  | 1       |
@@ -144,6 +145,7 @@ There is also the "suffixal form", which happens when the word is followed by a 
 | know                                     | dalti   | dalat-     |                                                                              | 5         |
 | learn, study                             | tanya   |            |                                                                              | strong    |
 | lie down                                 | wago    |            |                                                                              | strong    |
+| lie, tell lies                           | kuyi    | kay-       | kay- in any suffixed form including -ko // kayi- in cont./hab.               | 1         |
 | listen                                   | kiyo    |            |                                                                              | strong    |
 | live                                     | bon     |            |                                                                              | 3         |
 | look                                     | nefra   | nefër-     | nefër- in any suffixed form including -ko                                    | 4         |
@@ -172,6 +174,7 @@ There is also the "suffixal form", which happens when the word is followed by a 
 | take                                     | udra    |            |                                                                              | strong    |
 | talk                                     | tele    |            |                                                                              | strong    |
 | taste                                    | mi'o    | mi-        |                                                                              | 1         |
+| teach                                    | angël   |            |                                                                              | 3         |
 | think                                    | matse   |            |                                                                              | strong    |
 | touch, feel                              | senki   |            |                                                                              | strong, 5 |
 | visit                                    | rusle   |            |                                                                              | strong    |
@@ -179,6 +182,7 @@ There is also the "suffixal form", which happens when the word is followed by a 
 | wake up                                  | kamri   |            |                                                                              | strong    |
 | walk                                     | tanabi  | tanab-     | tanab- in any suffixed form including -ko                                    | 5         |
 | want, desire                             | sarna   |            | sarnanga- in cont./hab.                                                      | 3         |
+| win                                      | talo    | tal-       | tal- in any suffixed form including -ko                                      | 1         |
 | worry                                    | sobi    | sob-       |                                                                              | 5         |
 
 
@@ -240,6 +244,7 @@ There is also the "suffixal form", which happens when the word is followed by a 
 
 | meaning                           | word |
 | --------------------------------- | ---- |
+| around                            | nami |
 | in                                | run  |
 | like                              | sa   |
 | next to, to the side of           | selë |
